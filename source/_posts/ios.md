@@ -10,11 +10,12 @@ tags:
 
 ## 共享账号信息
 
-**更新时间：** 2026/11/30 18:27:26
+**更新时间：** 2026/12/01 07:35:44
 
 | 编号 | 邮箱 | 国家 | 状态 | 时间 | 操作 |
 | ------| ------| ------| ------| ------| ------|
-| TY-1 | veinedkdestdb8de@icloud.com | 未知(TY) | 正常 | 2026-11-30 | <a href="javascript:void(0)" onclick="copyEmail('veinedkdestdb8de@icloud.com')" style="background: #007bff; color: white; border: none; padding: 3px 8px; border-radius: 3px; cursor: pointer; font-size: 11px; text-decoration: none; display: inline-block; white-space: nowrap; margin-right: 5px;">复制邮箱</a><a href="javascript:void(0)" onclick="copyPassword('Chin283298')" style="background: #28a745; color: white; border: none; padding: 3px 8px; border-radius: 3px; cursor: pointer; font-size: 11px; text-decoration: none; display: inline-block; white-space: nowrap;">复制密码</a> |
+| TY-1 | lienbay1988@gmail.com | 未知(TY) | 正常 | 2026-11-30 | <a href="javascript:void(0)" onclick="copyEmail('lienbay1988@gmail.com')" style="background: #007bff; color: white; border: none; padding: 3px 8px; border-radius: 3px; cursor: pointer; font-size: 11px; text-decoration: none; display: inline-block; white-space: nowrap; margin-right: 5px;">复制邮箱</a><a href="javascript:void(0)" onclick="copyPassword('kFBZ9rDnFF')" style="background: #28a745; color: white; border: none; padding: 3px 8px; border-radius: 3px; cursor: pointer; font-size: 11px; text-decoration: none; display: inline-block; white-space: nowrap;">复制密码</a> |
+| TY-2 | BrianBryant1535@outlook.com | 未知(TY) | 正常 | 2026-11-30 | <a href="javascript:void(0)" onclick="copyEmail('BrianBryant1535@outlook.com')" style="background: #007bff; color: white; border: none; padding: 3px 8px; border-radius: 3px; cursor: pointer; font-size: 11px; text-decoration: none; display: inline-block; white-space: nowrap; margin-right: 5px;">复制邮箱</a><a href="javascript:void(0)" onclick="copyPassword('y7fWfA1DbP')" style="background: #28a745; color: white; border: none; padding: 3px 8px; border-radius: 3px; cursor: pointer; font-size: 11px; text-decoration: none; display: inline-block; white-space: nowrap;">复制密码</a> |
 
 **注意：**
 - 共享ID，可能随时被盗，强烈建议购买独享ID
